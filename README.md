@@ -1,5 +1,7 @@
 # magpie-bohrium-balance
 
+![Bohrium icon](icon.svg)
+
 把 **Bohrium 模型网关** 接进 Magpie 的供应商插件，并在账号卡片上读取、显示账户余额。
 
 - 按量 Key（`cpa_` 开头）：显示 **账户余额（人民币）** 与 **光子** 数量

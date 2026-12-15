@@ -1,0 +1,34 @@
+{
+  "name": "magpie-bohrium-balance",
+  "version": "1.0.0",
+  "description": "Bohrium model gateway provider plugin for Magpie: API key sign-in, model catalog and account balance (CNY balance + photon) on the account card.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "test",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "bohrium",
+    "balance",
+    "quota"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "Bohrium 余额",
+    "summary": {
+      "en": "Bohrium model gateway provider: API-key sign-in, live models, and account balance (CNY + photon) on the account card.",
+      "zh": "Bohrium 模型网关供应商插件：API Key 登录、模型列表，账户卡片显示余额（人民币 + 光子）。"
+    }
+  }
+}
